@@ -1,0 +1,23 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Temporary audit & scratch outputs
+scratch/
+*.audit.json
+place.json
+chart_audit.json
+test_*.json
+
+# Personal charts & secrets (never commit personal data or tokens!)
+personal_charts/
+.env
+.env.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
